@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "id": "LOW_TRL_LAB",
+      "description": "Projetos com TRL baixo tendem à esteira LAB",
+      "condition": "proposal.trl <= 4",
+      "score": 2,
+      "justification": "TRL inicial indica estágio experimental"
+    },
+    {
+      "id": "REGULATORY_TEC",
+      "description": "Projetos regulados favorecem a esteira Tec",
+      "condition": "proposal.regulatory == True",
+      "score": 3,
+      "justification": "Projeto com impacto regulatório"
+    },
+    {
+      "id": "HIGH_INVESTMENT_PARTNER",
+      "description": "Alto investimento sugere estratégia Partner",
+      "condition": "proposal.investment > 1000000",
+      "score": 1,
+      "justification": "Alto CAPEX favorece parceria"
+    }
+  ]
+}

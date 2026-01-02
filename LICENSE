@@ -1,0 +1,23 @@
+
+---
+
+# 🧠 CÓDIGOS FALTANTES (PRONTOS PARA USO)
+
+---
+
+## 📄 `src/config.py`
+Configura parâmetros globais da PoC.
+
+```python
+# Configurações gerais da Prova de Conceito (TRL 3)
+
+APP_NAME = "Innovation Governance Platform - PoC"
+ENVIRONMENT = "LAB"
+
+AUDIT_LOG_FILE = "audit_log.json"
+
+# Parâmetros simulados de compliance
+ENABLE_COI_CHECK = True
+
+# Thresholds experimentais
+MIN_SCORE_TEC = 3
